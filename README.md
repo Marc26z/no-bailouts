@@ -2,7 +2,7 @@
 
 ![No Bailouts](https://github.com/Marc26z/no-bailouts/blob/main/assets/no-bailouts-original.jpg?raw=true)
 
-“The genesis block contains a hidden message within it. The [coinbase(https://en.bitcoin.it/wiki/Transaction#Generation) transaction input contains the text “The Times 03/Jan/2009 Chancellor on brink of second bailout for banks.”
+“The genesis block contains a hidden message within it. The [coinbase](https://en.bitcoin.it/wiki/Transaction#Generation) transaction input contains the text “The Times 03/Jan/2009 Chancellor on brink of second bailout for banks.”
 ― Andreas M. Antonopoulos, Mastering Bitcoin: Unlocking Digital
 
 The Following was written by Kimmie K3:
