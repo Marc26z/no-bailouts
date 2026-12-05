@@ -9,6 +9,9 @@
 
 The purpose of this website is to show people how to decipher this hidden message Satoshi Nakamoto left in the Genesis Block.
 
+## Coded With Kimmie 3
+I coded it using Kimmie K3, but checked the terminal output myself.It shoudl work on Mac, Linux, or Windows with WSL installed. You cah also just use this [website](https://marc26z.github.io/no-bailouts/).
+
 
 
 *The Following was written by Kimmie K3:*
